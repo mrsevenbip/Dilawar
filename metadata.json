@@ -1,0 +1,6 @@
+{
+  "name": "FitHome",
+  "description": "7-Day No-Equipment Workout Tracker with a premium dark theme and smooth, spring-based animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
